@@ -5,6 +5,7 @@ The code is divided into two separate layers written in python. Each layer is fu
 
 The structure of the code is as follows:  
 
-**_If you use this code, please cite our paper. [A 5G multi-gNodeB simulator for ultra-reliable 0.5–100 GHz communication in indoor Industry 4.0 environments](https://www.sciencedirect.com/science/article/pii/S1389128623005480)_**
+**_If you use this code, please cite our paper._**
+[A 5G multi-gNodeB simulator for ultra-reliable 0.5–100 GHz communication in indoor Industry 4.0 environments](https://www.sciencedirect.com/science/article/pii/S1389128623005480)
 
 ![Simulator (1)](https://github.com/AlirezaMohammadpour85/5G_indoor_simulator_/assets/87851774/5e919758-3c74-4c51-9bd1-6b720ea9789e)
